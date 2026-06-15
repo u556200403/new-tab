@@ -1,5 +1,27 @@
-# Vue 3 + TypeScript + Vite
+# New Tab
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Кастомная стартовая страница (New Tab) для браузера в виде Chrome-расширения. 
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+## Возможности
+
+- **Кастомная новая вкладка**: Полная замена стандартной страницы новой вкладки браузера.
+- **Локальное хранилище**: Надежное сохранение настроек и данных виджетов через `localforage`.
+
+## 🚀 Начало работы
+
+### Предварительные требования
+
+Убедитесь, что у вас установлены:
+- [Node.js](https://nodejs.org/) (версия 18.x или выше)
+- npm, yarn или pnpm
+
+### Установка зависимостей
+
+Склонируйте репозиторий и установите зависимости:
+
+```bash
+npm install
+# или
+yarn install
+# или
+pnpm install
