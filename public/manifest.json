@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Purry New Tab",
+  "version": "1.0.0",
+  "description": "Кастомная стартовая страница с виджетами",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "bookmarks",
+    "storage"
+  ],
+  "action": {
+    "default_title": "Новая вкладка"
+  }
+}
